@@ -30,7 +30,7 @@ class PredictionInput(BaseModel):
 
 @app.get("/")
 def root():
-    return {"message": "Loan Approval API is running"}
+    return {"message": "Loan Approval API is running.."}
 
 
 @app.get("/health")
