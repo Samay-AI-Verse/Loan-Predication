@@ -1,16 +1,23 @@
+---
+title: Loan Prediction API
+emoji: 🚀
+colorFrom: blue
+colorTo: green
+sdk: docker
+app_file: app.py
+app_port: 7860
+pinned: false
+---
+
 # Loan-Predication
 
-This project is a FastAPI-based web application for loan approval prediction,
-designed to be deployed on Hugging Face Spaces using Docker.
+FastAPI-based Loan Approval Prediction API deployed on Hugging Face Spaces.
 
 ## Features
-- Loan approval prediction using a trained ML model
-- FastAPI REST API
-- Dockerized backend
-- Hugging Face Spaces compatible
-
-## Usage
-Build and run the Docker container locally, or deploy directly to Hugging Face Spaces.
+- Loan approval prediction using Random Forest
+- FastAPI backend
+- Dockerized deployment
+- Hugging Face model hub integration
 
 ## Author
 Samay-Verse
