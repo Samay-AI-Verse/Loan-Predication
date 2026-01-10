@@ -43,7 +43,7 @@ def predict(features: PredictionInput):
     df = pd.DataFrame([features.dict()])
     prediction = model.predict(df)[0]
 
-    if prediction == 1:
+    if prediction == 0:
         return {"loan_status": "Approved"}
     else:
         return {"loan_status": "Rejected"}
