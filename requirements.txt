@@ -1,10 +1,8 @@
 fastapi
 uvicorn
-scikit-learn
-joblib
-huggingface-hub
 pandas
 numpy
-pydantic
-python-multipart
+scikit-learn
+joblib
 gradio
+huggingface_hub
