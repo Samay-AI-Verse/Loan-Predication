@@ -6,3 +6,5 @@ huggingface-hub
 pandas
 numpy
 pydantic
+python-multipart
+gradio
